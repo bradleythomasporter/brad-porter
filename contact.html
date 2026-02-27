@@ -3,27 +3,41 @@
 
 <head>
   <meta charset="utf-8">
-  <title>contact details</title>
+  <title>Contact – Brad Porter</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <p>Phone number: <b>07910069243</b></p>
-  <p>Email adress: <b>bradleyrobinson94@gmail.com</b></p>
-  <hr>
-  <form class=""action="mailto:bradleyrobinson94@gmail.com"method="post"enctype="text/>plain">
-    <label>Your name:</label>
-    <input type="text" name="your name" value="">
-    <br>
-    <label>Your email:</label>
-    <input type="email" name="your email"<br>
-    <br>
-    <label>Your message:</label><br>
-    <textarea name="yourmessage" rows="10" cols="30"></textarea>
-    <input type="submit" /><br>
-    <br>
-    <br>
-    <input type="date">
-  </form>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="hobbies.html">My Hobbies</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="container">
+    <h2>Contact Details</h2>
+    <p>Phone: <strong>07910 069 243</strong></p>
+    <p>Email: <strong><a href="mailto:bradleyrobinson94@gmail.com">bradleyrobinson94@gmail.com</a></strong></p>
+
+    <hr>
+
+    <h3>Send a Message</h3>
+    <form action="mailto:bradleyrobinson94@gmail.com" method="post" enctype="text/plain">
+      <div class="form-group">
+        <label for="name">Your name:</label>
+        <input type="text" id="name" name="name">
+      </div>
+      <div class="form-group">
+        <label for="email">Your email:</label>
+        <input type="email" id="email" name="email">
+      </div>
+      <div class="form-group">
+        <label for="message">Your message:</label><br>
+        <textarea id="message" name="message" rows="10" cols="30"></textarea>
+      </div>
+      <input type="submit" value="Send">
+    </form>
+  </div>
 </body>
 
 </html>
